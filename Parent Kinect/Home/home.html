@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="icon" type="image/x-icon" href="file:///media/fuse/drivefs-3a46ddf5050fc72b9a1ce8572390867c/root/Parent%20Kinect/logo-2-removebg-preview.png">
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+    <!-- Top navigation bar -->
+    <div class="topnav">
+        <a class="active" href="#">Home</a>
+        <a href="file:///media/fuse/drivefs-3a46ddf5050fc72b9a1ce8572390867c/root/Parent%20Kinect/parent-network.html">Parent Network</a>
+        <a href="file:///media/fuse/drivefs-3a46ddf5050fc72b9a1ce8572390867c/root/Parent%20Kinect/resources.html">Resources</a>
+        <a href="file:///media/fuse/drivefs-3a46ddf5050fc72b9a1ce8572390867c/root/Parent%20Kinect/volunteer.html">Volunteer</a>
+        <a href="file:///media/fuse/drivefs-3a46ddf5050fc72b9a1ce8572390867c/root/Parent%20Kinect/profile.html">Profile</a>
+    </div>
+    <br>
+    <center><img src="file:///media/fuse/drivefs-3a46ddf5050fc72b9a1ce8572390867c/root/Parent%20Kinect/logo-2.jpg" alt="Parent Kinect Image" class="center" style="height: 200px; width: 200px"></center>
+    <br>
+    
+ <!--Side box and events-->
+    <body>
+    <div class="right-box">
+        <div class="section">
+            <h2>Place Holder</h2>
+            <a href="file:///media/fuse/drivefs-3a46ddf5050fc72b9a1ce8572390867c/root/Parent%20Kinect/parent-network.html"> Go to Messages </a>
+           <!--This is where the pop-up window Starts-->
+            <div id="popup" class="popup-container">
+    <div class="popup-content">
+        <span class="close-btn" onclick="closePopup()">&times;</span>
+        <h2>Messages</h2>
+        <iframe src="file:///media/fuse/drivefs-3a46ddf5050fc72b9a1ce8572390867c/root/Parent%20Kinect/parent-network.html" width="100%" height="200" frameborder="0"></iframe>
+    </div>
+</div>
+
+<button onclick="openPopup()">Open Messages</button>
+
+          <!--This is where the pop-up window Ends-->
+        </div>
+        <div class="section">
+            <h2>Want to see the Most Recent Grades?</h2>
+        </div>
+        <div class="section">
+            <h2>Section 3</h2>
+            <p>Text for section 3.</p>
+        </div>
+    </div>
+</body>
+    
+    <!-- Calendar Section -->
+    <center>
+<iframe src="https://calendar.google.com/calendar/embed?  src=c_10d82b85ed5a3775c8c07ba8a0e1345bdd11cd380fb8b9837bbdf3db4914d180%40group.calendar.google.com&ctz=America%2FChicago" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+    </center>
+   
+    <!-- Posting Section -->
+    <div class="centered-textbox">
+  <textarea id="postInput" placeholder="Enter post"></textarea>
+  <button onclick="addPost()">Post</button>
+  <div id="postList"></div>
+</div>
+
+    <!-- Event Section -->
+    <center>
+        <div class="container">
+            <div class="box">
+                <div class="inner-box">Events Go Here!</div>
+                <!-- Add more boxes as needed -->
+            </div>
+        </div>
+    </center>
+
+    <footer>
+        <p>Location: <a href="https://maps.app.goo.gl/nVAYCSupnCR6KpVV7">28871 N Fremont Center Rd, Mundelein, IL 60060</a></p>
+        <p>Call us at: <a href="tel:+18475660169">+1-847-566-0169</a></p>
+    </footer>
+
+    <script src="home.js"></script>
+</body>
+</html>
